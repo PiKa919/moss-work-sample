@@ -1,0 +1,25 @@
+Open navigation menu
+My Project
+/
+Logs & Traces
+Logs & Traces
+Requests
+Index events
+My Project
+All models
+Error
+Any route
+Last hour
+Last 24 hours
+Last 7 days
+Requests
+29
+First token p50
+75ms
+p95
+300ms
+Errors
+0%
+Reply cache
+6.9%
+No requests in the last 24 hours.

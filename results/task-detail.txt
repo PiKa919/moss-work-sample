@@ -1,0 +1,41 @@
+Open navigation menu
+My Project
+/
+Tasks
+task_20a1c30d5ab3187de374ce34fc8a20a4
+Extract main heading text
+Share
+Run again
+
+Read the main heading at the starting page. Return its exact text in heading.
+
+Succeeded
+task_20a1c30d5ab3187de374ce34fc8a20a4
+Nov 26, 5:04 PM – 5:05 PM
+Time
+27s of 2 min
+Spend
+$0.006 of $0.15
+Steps
+4
+Tokens
+29,678
+Model
+Moss Fast
+https://example.com
+Recording
+Captions
+0:08
+0:28
+2 example.com
+0:11
+4 example.com
+0:16
+6 example.com
+0:19
+Result
+Matches the schema
+{
+  "heading": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+}
+Files, screenshots and the video are kept until Dec 3, 5:05 PM.

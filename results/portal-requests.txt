@@ -1,0 +1,112 @@
+Open navigation menu
+My Project
+/
+Logs & Traces
+Logs & Traces
+Requests
+Index events
+My Project
+All models
+Any status
+Any route
+Last hour
+Last 24 hours
+Last 7 days
+Requests
+29
+First token p50
+75ms
+p95
+300ms
+Errors
+0%
+Reply cache
+6.9%
+Time	Request ID	Model	Status	First token	Total	Tokens in / out	Retrievals
+17:08:25	
+f1bf68234ea301de4e00607f2b2454cb
+	google/gemini-3.5-flash-lite	OK	563ms	565ms	39 / 2	0
+17:07:38	
+c1178a9bb706344e8f5ae4a085f64a2d
+	moss/fastlane-1	OK	75ms	106ms	434 / 7	1
+17:07:38	
+428591e513192bfdc1e730f5c51708af
+	moss/fastlane-1	OK	74ms	105ms	435 / 7	1
+17:07:38	
+45f69b326470bd1600c5e41e18596152
+	moss/fastlane-1	OK	74ms	106ms	435 / 7	1
+17:07:38	
+deec4f45f59ef22d03a54d42331c24c8
+	moss/fastlane-1	OK	76ms	107ms	434 / 7	1
+17:07:37	
+730f23346004daa6005aa445b55953c9
+	moss/fastlane-1	OK	84ms	115ms	435 / 7	1
+17:07:05	
+aaba74ec7a36dc9160ffd2064e236945
+	moss/fastlane-1	OK	76ms	229ms	466 / 27	1
+17:07:05	
+d5cd689f0094de0637883de737760752
+	moss/fastlane-1	Cache hit	0ms	0ms	0 / 1	0
+17:07:05	
+ea545dbba7003487e6b94f96f8839e13
+	moss/fastlane-1	OK	85ms	237ms	466 / 27	1
+17:07:00	
+159424e590d62c145d03415cc7048dc9
+	moss/fastlane-1	OK	52ms	65ms	141 / 2	0
+17:06:46	
+e13238d5f66156af441c7c0de260bd17
+	moss-fast	OK	—	3,067ms	9,411 / 76	0
+17:06:39	
+c5049f3646d0634ebc816c03dee47ad9
+	moss/fastlane-1	OK	46ms	59ms	107 / 3	0
+17:06:38	
+5ac51293d652dea43270078b1481b37d
+	moss-fast	OK	—	3,035ms	5,603 / 433	0
+17:06:35	
+f9918029c6ddef4848092b70b706a967
+	moss-fast	OK	—	6,519ms	4,793 / 850	0
+17:06:28	
+4784df0d84f8610064d7a4b713b4b796
+	moss-fast	OK	—	979ms	3,998 / 92	0
+17:06:27	
+8171fba9c75e2378bcec0dfedfb17e94
+	moss-fast	OK	—	1,519ms	3,208 / 87	0
+17:06:26	
+79e5488f3c2b7159a2d787541686595d
+	moss-fast	OK	—	2,296ms	2,419 / 86	0
+17:06:23	
+7d52bd0ba0362351f6910ecaf96cd451
+	moss-fast	OK	—	974ms	2,296 / 88	0
+17:06:22	
+2753714c370e73ab2c8216177adf7130
+	moss-fast	OK	—	2,307ms	2,230 / 53	0
+17:06:20	
+6b5234df6e604bffd9e1d6dc685e72ac
+	moss-fast	OK	—	5,432ms	569 / 264	0
+17:06:14	
+6d2db36e42f7f1c0a068c339feb9926a
+	moss-fast	OK	—	855ms	957 / 43	0
+17:05:02	
+ce32113b83d7f95555b1db8aa294190c
+	moss-fast	OK	—	7,086ms	8,823 / 449	0
+17:04:55	
+5865d718f0d00a9388e0c868d6cf59c2
+	moss-fast	OK	—	3,176ms	7,997 / 281	0
+17:04:50	
+fc3e43deba3788c791d57bdbb4f79cfa
+	moss-fast	OK	—	3,101ms	5,240 / 146	0
+17:04:45	
+b77310c6047c9e42fd5cb65046cea959
+	moss-fast	OK	—	1,864ms	5,015 / 205	0
+17:04:41	
+87344036e0c4bc9fae71c0bd78127049
+	moss-fast	OK	—	1,888ms	856 / 38	0
+17:04:25	
+db6af447a90336fe35a5c47ad9e625e9
+	moss/fastlane-1	OK	42ms	56ms	106 / 3	0
+17:04:25	
+8472c1199ac7f0f88084934d6fda4869
+	moss/fastlane-1	Cache hit	0ms	0ms	0 / 1	0
+17:04:25	
+ecee7f84697e6772f02efa661de4e8a5
+	moss/fastlane-1	OK	52ms	62ms	106 / 3	0

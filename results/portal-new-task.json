@@ -1,0 +1,26 @@
+{
+  "controls": [
+    {
+      "description": null,
+      "placeholder": "https://booking.example.com",
+      "title": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "description": null,
+      "placeholder": "30",
+      "title": "",
+      "type": "text",
+      "value": ""
+    },
+    {
+      "description": null,
+      "placeholder": "2.00",
+      "title": "",
+      "type": "text",
+      "value": ""
+    }
+  ],
+  "text": "New task\n\nAn agent works toward the goal in a browser and stops there, or at a limit.\n\nGoal\nStart URL\n(optional)\n\nWithout one, the agent starts from a web search.\n\nModel\nMoss Balanced\n\nThe default. Most tasks.\n\nOptions\nTime limit\nmin\nSpend limit\n$\nOutput schema\n(optional)\n\nJSON Schema for one object. Leave it empty for a text result.\n\nGet code\nCancel\nRun task\nClose"
+}

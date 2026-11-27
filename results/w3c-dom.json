@@ -1,0 +1,46 @@
+{
+  "h1": "Tables with Two Headers",
+  "rows": [
+    [
+      "",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    [
+      "09:00 – 11:00",
+      "Closed",
+      "Open",
+      "Open",
+      "Closed",
+      "Closed"
+    ],
+    [
+      "11:00 – 13:00",
+      "Open",
+      "Open",
+      "Closed",
+      "Closed",
+      "Closed"
+    ],
+    [
+      "13:00 – 15:00",
+      "Open",
+      "Open",
+      "Open",
+      "Closed",
+      "Closed"
+    ],
+    [
+      "15:00 – 17:00",
+      "Closed",
+      "Closed",
+      "Closed",
+      "Open",
+      "Open"
+    ]
+  ],
+  "url": "https://www.w3.org/WAI/tutorials/tables/two-headers/"
+}

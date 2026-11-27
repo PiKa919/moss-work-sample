@@ -1,0 +1,37 @@
+Open navigation menu
+My Project
+/
+Tasks
+Tasks
+New task
+A browser agent works toward your goal, within the time and spend limits you set.
+Any status
+Tasks
+5
+Success rate
+50% (2 of 4)
+Median time
+7s
+Spend
+$0.06
+Task	Status	Model	Time	Cost	Created
+
+Check delivery slot availability
+www.w3.org
+	Failed	Moss Balanced	7s	$0.025	Nov 26, 5:10 PM
+
+Check Delivery Slots Availability
+www.w3.org
+	Failed	Moss Balanced	6s	$0.025	Nov 26, 5:09 PM
+
+Check delivery slots availability
+www.w3.org
+	Cancelled	Moss Fast	3s	$0.000	Nov 26, 5:06 PM
+
+Check delivery slots table
+www.w3.org
+	Succeeded	Moss Fast	37s	$0.009	Nov 26, 5:06 PM
+
+Extract main heading text
+example.com
+	Succeeded	Moss Fast	27s	$0.006	Nov 26, 5:04 PM

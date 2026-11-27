@@ -1,0 +1,37 @@
+Open navigation menu
+My Project
+/
+Tasks
+task_9f6ab159d7359e05b6e69a01e68ff207
+Check Delivery Slots Availability
+Share
+Run again
+
+Read the Delivery slots table. Return whether Wednesday 11:00 to 13:00 is open, whether Friday 15:00 to 17:00 is open, and the Saturday 11:00 to 13:00 cell. Use null for a day absent from the table. Use only this page.
+
+Failed
+task_9f6ab159d7359e05b6e69a01e68ff207
+Nov 26, 5:09 PM – 5:09 PM
+Stopped at the spend limit before reaching the goal. budget_exceeded
+Time
+6s of 1 min
+Spend
+$0.025 of $0.01
+Steps
+1
+Tokens
+8,575
+Model
+Moss Balanced
+https://www.w3.org/WAI/tutorials/tables/two-headers/
+Recording
+Captions
+0:00
+0:06
+Step 2
+0:05
+Result
+
+No result: the task ended before reaching the goal.
+
+Files, screenshots and the video are kept until Dec 3, 5:09 PM.
